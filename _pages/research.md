@@ -66,10 +66,6 @@ This project explores how individuals and institutions perceive and value the ec
 
 [“The Cost of Climate Action: Experimental Evidence on the Impact of Climate Information on Charitable Donations to Climate Activism,”](https://arxiv.org/abs/2409.17378) with Samantha Wetherell (Oxford), is published in the *Agricultural and Resource Economics Review* (2026). “The Economics of Climate Adaptation: A Bounded Narrative Review of Methodologies,” with R. Guerra Su (TAMU), G. Collins (TANGO), and K. Jacobs (UArizona), is forthcoming in the *Environment and Development Economics* and available as a working paper on [arXiv](https://arxiv.org/abs/2411.16893).
 
-### Risk and Rainfall
-
-With R. Branham and J. Michler, this project examines how farmers' risk preferences are shaped by their direct experience with crop shocks, connecting behavioral risk attitudes to the climate-adaptation valuation questions above.
-
 ### Coping with Extreme Heat
 
 With J. Lanser, this project examines cooling strategies and access constraints during extreme heat events in Puerto Rico, extending the climate-hazard agenda beyond drought and rainfall variability to heat as a distinct risk.
@@ -79,6 +75,10 @@ With J. Lanser, this project examines cooling strategies and access constraints 
 With J. Taylor, this project estimates the total economic value of federal public lands in Arizona, bringing environmental valuation methods to bear on land-use and conservation policy questions.
 
 ## Ethics, Generative AI, and Machine Learning
+
+### Public Use, Private Lives: Informed Consent for Public Use Survey Data
+
+This work revisits informed consent for household survey data that are released for public use. Respondents agree to take part in a specific survey, but their data may later be shared, linked, and reused by researchers they will never meet, for purposes no one anticipated at the time of collection. We examine what meaningful consent looks like under these conditions and what it implies for the institutions that collect and release survey data and for the researchers who use it. The project builds on earlier work on ethics in development research, including [“What Do You Mean by ‘Informed Consent’? Ethics in Development Research”](https://onlinelibrary.wiley.com/doi/full/10.1002/aepp.13112) (with M. Smale) in *Applied Economic Perspectives and Policy*. Collaborators: A. Palacios-López (World Bank), T. Kilic (World Bank).
 
 ### Mining Meaning: Generative AI and Literature Reviews
 
