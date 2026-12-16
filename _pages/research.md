@@ -34,9 +34,9 @@ This work explores the opportunities and challenges of incorporating gridded wea
 
 This project (with R. Guerra Su) extends the measurement agenda to a six-country study of agricultural productivity dynamics, examining how measurement choices and data quality shape productivity estimates at scale across diverse farming systems.
 
-### wxsum: Tools for Weather Data Processing
+### wxsum and wxsumR: Tools for Weather Data Processing
 
-Alongside this research, we've developed *wxsum*, a Stata module for processing temperature and precipitation data for economic analysis (available via SSC: `ssc install wxsum`, and on [GitHub](https://github.com/jdavidm/wxsum)). A companion methods paper (with J.D. Michler, O. Barriga Cabanillas, A. Michuda, J.C. Oliver) documents the approach behind the tool.
+Alongside this research, we've developed a pair of packages for processing temperature and precipitation data for economic analysis: *wxsum* for Stata (available via SSC: `ssc install wxsum`, and on [GitHub](https://github.com/jdavidm/wxsum)) and *wxsumR* for R (forthcoming). A companion methods paper (with J.D. Michler, O. Barriga Cabanillas, A. Michuda, J.C. Oliver), forthcoming in the [*Stata Journal*](https://www.stata-journal.com/), documents the approach behind these tools.
 
 ## Households and Food Security
 
