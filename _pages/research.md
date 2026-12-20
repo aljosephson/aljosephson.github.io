@@ -68,11 +68,11 @@ This project explores how individuals and institutions perceive and value the ec
 
 ### Coping with Extreme Heat
 
-With J. Lanser, this project examines cooling strategies and access constraints during extreme heat events in Puerto Rico, extending the climate-hazard agenda beyond drought and rainfall variability to heat as a distinct risk.
+This project examines cooling strategies and access constraints during extreme heat events in Puerto Rico, extending the climate-hazard agenda beyond drought and rainfall variability to heat as a distinct risk. Collaborator: J. Lanser.
 
 ### The Value of Public Lands
 
-With J. Taylor, this project estimates the total economic value of federal public lands in Arizona, bringing environmental valuation methods to bear on land-use and conservation policy questions.
+This project estimates the total economic value of federal public lands in Arizona, bringing environmental valuation methods to bear on land-use and conservation policy questions. Collaborator: J. Taylor.
 
 ## Ethics, Generative AI, and Machine Learning
 
