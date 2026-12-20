@@ -32,7 +32,7 @@ This work explores the opportunities and challenges of incorporating gridded wea
 
 ### Crop Productivity Dynamics Across Sub-Saharan Africa
 
-This project (with R. Guerra Su) studies how smallholder crop productivity changed between 2008 and 2021 in six Sub-Saharan African countries: Ethiopia, Malawi, Mali, Niger, Nigeria, and Tanzania. Using harmonized World Bank LSMS-ISA data, we measure productivity as real output value per hectare and estimate a common set of trend specifications at four levels of aggregation: the plot, household, plot manager, and geographic cluster. We find little evidence of broad-based productivity growth, but the conclusion depends on the level of aggregation. Plot-level specifications often suggest decline, while more aggregated specifications are generally flat. A within-between decomposition for a balanced household panel shows that the overall decline is driven primarily by a negative between-household component rather than within-household deterioration, and a parallel decomposition of labor shows a shift from family to hired labor without corresponding productivity gains. These findings suggest that widely used aggregation choices can materially change inference about agricultural productivity trends, and they help explain why evidence of broad-based gains remains limited.
+This project studies how smallholder crop productivity changed between 2008 and 2021 in six Sub-Saharan African countries: Ethiopia, Malawi, Mali, Niger, Nigeria, and Tanzania. Using harmonized World Bank LSMS-ISA data, we measure productivity as real output value per hectare and estimate a common set of trend specifications at four levels of aggregation: the plot, household, plot manager, and geographic cluster. We find little evidence of broad-based productivity growth, but the conclusion depends on the level of aggregation. Plot-level specifications often suggest decline, while more aggregated specifications are generally flat. A within-between decomposition for a balanced household panel shows that the overall decline is driven primarily by a negative between-household component rather than within-household deterioration, and a parallel decomposition of labor shows a shift from family to hired labor without corresponding productivity gains. These findings suggest that widely used aggregation choices can materially change inference about agricultural productivity trends, and they help explain why evidence of broad-based gains remains limited. We have a working paper, available upon request. Collaborator: R. Guerra Su (TAMU).
 
 ### wxsum and wxsumR: Tools for Weather Data Processing
 
@@ -68,11 +68,11 @@ This project explores how individuals and institutions perceive and value the ec
 
 ### Coping with Extreme Heat
 
-With J. Lanser, this project examines cooling strategies and access constraints during extreme heat events in Puerto Rico, extending the climate-hazard agenda beyond drought and rainfall variability to heat as a distinct risk.
+This project examines cooling strategies and access constraints during extreme heat events in Puerto Rico, extending the climate-hazard agenda beyond drought and rainfall variability to heat as a distinct risk. Collaborator: J. Lanser.
 
 ### The Value of Public Lands
 
-With J. Taylor, this project estimates the total economic value of federal public lands in Arizona, bringing environmental valuation methods to bear on land-use and conservation policy questions.
+This project estimates the total economic value of federal public lands in Arizona, bringing environmental valuation methods to bear on land-use and conservation policy questions. Collaborator: J. Taylor.
 
 ## Ethics, Generative AI, and Machine Learning
 
