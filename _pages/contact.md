@@ -35,7 +35,7 @@ nav_order: 4
     <div class="card h-100 z-depth-0">
       <div class="card-body">
         <h5 class="card-title">Department</h5>
-        <p class="card-text"><a href="https://cals.arizona.edu/arec/faculty/anna-josephson" target="_blank" rel="noopener">Faculty Profile &rarr;</a></p>
+        <p class="card-text"><a href="https://aaec.arizona.edu/person/anna-josephson" target="_blank" rel="noopener">Faculty Profile &rarr;</a></p>
       </div>
     </div>
   </div>
