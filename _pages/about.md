@@ -21,4 +21,4 @@ I am an Associate Professor in the Department of Agricultural and Applied Econom
 
 My research, generally in low-income contexts, integrates applied economics and metascience: I study how data, methods, and assumptions shape (and sometimes distort) our understanding of well-being.
 
-My book, [Research Ethics in Applied Economics: A Practical Guide](https://www.routledge.com/Research-Ethics-in-Applied-Economics-A-Practical-Guide/Josephson-Michler/p/book/9780367457419), is available from Routledge and [Amazon](https://www.amazon.com/Research-Ethics-Applied-Economics-Practical-ebook/dp/B0BX9F56CF).
+My book with Jeffrey Michler, [*Research Ethics in Applied Economics: A Practical Guide*](https://www.routledge.com/Research-Ethics-in-Applied-Economics-A-Practical-Guide/Josephson-Michler/p/book/9780367457419), is available from Routledge and [Amazon](https://www.amazon.com/Research-Ethics-Applied-Economics-Practical-ebook/dp/B0BX9F56CF).

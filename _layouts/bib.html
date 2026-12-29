@@ -85,11 +85,12 @@
           {%- if entry.month -%}
             {%- capture entrymonth -%}{{ " " }}{{ entry.month | capitalize }}{%- endcapture -%}
           {%- endif -%}
+          {%- assign yeartext = entry.pubstate | default: entry.year -%}
           {%- if entry.year -%}
             {%- if entrytype != "" -%}
-              {%- capture entryyear -%}, {{entry.year}}{%- endcapture -%}
+              {%- capture entryyear -%}, {{yeartext}}{%- endcapture -%}
             {%- else -%}
-              {%- capture entryyear -%}{{entry.year}}{%- endcapture -%}
+              {%- capture entryyear -%}{{yeartext}}{%- endcapture -%}
             {%- endif -%}
           {%- endif -%}
           {%- capture periodical -%}{{ entrytype }}{{ entrymonth }}{{ entryyear }}{%- endcapture -%}
