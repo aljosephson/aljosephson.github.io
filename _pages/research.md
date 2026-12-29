@@ -6,7 +6,7 @@ nav: true
 nav_order: 1
 ---
 
-My research, generally in low-income contexts, integrates applied economics and metascience. I examine how data, methods, and assumptions shape (and sometimes distort) what we conclude about food security, welfare, and agricultural outcomes. Across settings around the world, my work examines the links between people and their risky environments, exploring how they pursue survival, recovery, and resilience in the face of uncertainty and risk.
+My research integrates applied economics and metascience, with a focus on low-income settings. I study how data, methods, and assumptions shape (and sometimes distort) what we conclude about food security, welfare, and agricultural outcomes. Across settings around the world, my work examines the links between people and their risky environments, exploring how they pursue survival, recovery, and resilience in the face of uncertainty and risk.
 
 I also study the process of economic research, including ethics and generative AI in research and gender in the profession. My book with Jeffrey Michler, [*Research Ethics in Applied Economics: A Practical Guide*](https://www.routledge.com/Research-Ethics-in-Applied-Economics-A-Practical-Guide/Josephson-Michler/p/book/9780367457419), is available from [Routledge](https://www.routledge.com/Research-Ethics-in-Applied-Economics-A-Practical-Guide/Josephson-Michler/p/book/9780367457419) and [Amazon](https://www.amazon.com/Research-Ethics-Applied-Economics-Practical-ebook/dp/B0BX9F56CF).
 
