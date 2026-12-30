@@ -6,21 +6,27 @@ nav: true
 nav_order: 1
 ---
 
-My research integrates applied economics and metascience, with a focus on low-income settings. I study how data, methods, and assumptions shape (and sometimes distort) what we conclude about food security, welfare, and agricultural outcomes. Across settings around the world, my work examines the links between people and their risky environments, exploring how they pursue survival, recovery, and resilience in the face of uncertainty and risk.
+My research integrates applied economics and metascience, with a focus on low-income settings. I study how data, methods, and assumptions shape (and sometimes distort) what we conclude about food security, welfare, and agricultural outcomes. Those conclusions matter, particularly for our understanding of how people pursue survival, recovery, and resilience in risky environments.
 
-I also study the process of economic research, including ethics and generative AI in research and gender in the profession. My book with Jeffrey Michler, [*Research Ethics in Applied Economics: A Practical Guide*](https://www.routledge.com/Research-Ethics-in-Applied-Economics-A-Practical-Guide/Josephson-Michler/p/book/9780367457419), is available from [Routledge](https://www.routledge.com/Research-Ethics-in-Applied-Economics-A-Practical-Guide/Josephson-Michler/p/book/9780367457419) and [Amazon](https://www.amazon.com/Research-Ethics-Applied-Economics-Practical-ebook/dp/B0BX9F56CF).
+I apply the same lens to the research process itself, including ethics, generative AI, and gender in the profession. My book with Jeffrey Michler, [*Research Ethics in Applied Economics: A Practical Guide*](https://www.routledge.com/Research-Ethics-in-Applied-Economics-A-Practical-Guide/Josephson-Michler/p/book/9780367457419), is available from [Routledge](https://www.routledge.com/Research-Ethics-in-Applied-Economics-A-Practical-Guide/Josephson-Michler/p/book/9780367457419) and [Amazon](https://www.amazon.com/Research-Ethics-Applied-Economics-Practical-ebook/dp/B0BX9F56CF).
 
 For a full list of publications, see my [CV]({{ '/cv/' | relative_url }}) or [Google Scholar profile](https://scholar.google.com/citations?user=pnF-j68AAAAJ).
 
-## Measurement in Weather and Agriculture
+## Metascience: Measurement and Inference
 
-### Estimating the Impact of Weather on Agriculture
+How do choices about data, measures, and specifications change what we find?
 
-This work seeks to quantify the significance and magnitude of the effect of measurement error in satellite weather data on modeling agricultural production, agricultural productivity, and resilience outcomes. We combine geo-spatial weather data from a variety of satellite sources with the geo-referenced household survey data from seven sub-Saharan African countries that are part of the World Bank Living Standards Measurement Study – Integrated Surveys on Agriculture initiative. Our goal is to provide systematic evidence on which weather metrics have strong predictive power over a large set of crops and countries and which metrics are only useful in highly specific settings. More details available on [OSF](https://osf.io/8hnz5/) with a [working paper on arXiv](https://arxiv.org/abs/2012.11768) and from the [World Bank](https://openknowledge.worldbank.org/handle/10986/36643). Collaborators: T. Kilic (World Bank), J.D. Michler (UArizona), S. Murray (World Bank).
+### The Mismeasure of Weather
 
-Our two publications from this project have been published in the *Journal of Development Economics*: [“Privacy protection, measurement error, and the integration of remote sensing and socioeconomic survey data”](https://www.sciencedirect.com/science/article/pii/S0304387822000839) and [“The Mismeasure of Weather: Using Earth Observation Data for Estimation of Socioeconomic Outcomes.”](https://www.sciencedirect.com/science/article/abs/pii/S030438782500104X) We also have a working paper available on arXiv: [“The Mis-Measure of Weather: Using Remotely Sensed Earth Observation Data in Economic Contexts.”](https://arxiv.org/abs/2409.07506)
+*Journal of Development Economics* (2026) · [Article](https://www.sciencedirect.com/science/article/abs/pii/S030438782500104X) · [Working paper](https://arxiv.org/abs/2409.07506)
 
-A related strand of this work interrogates the robustness of weather-based identification strategies themselves. “Cloudy With A Chance of Significance: Specification Search and the Illusion of Exogeneity in Remotely Sensed Weather Data” (with J.D. Michler, C. Agme, T. Kilic) examines how sensitive commonly used weather instruments are to specification choices, serving as a direct stress test of the methods underlying much of the applied weather-economics literature, including our own.
+Results depend on which Earth observation dataset is used, so studies should test alternative sources. We link satellite weather data to household surveys from sub-Saharan Africa. A companion article on [privacy protection and measurement error](https://www.sciencedirect.com/science/article/pii/S0304387822000839) appears in the same journal, and an earlier paper, [“Estimating the Impact of Weather on Agriculture,”](https://arxiv.org/abs/2012.11768) is also available from the [World Bank](https://openknowledge.worldbank.org/handle/10986/36643), with [materials on OSF](https://osf.io/8hnz5/). Collaborators: T. Kilic (World Bank), J.D. Michler (UArizona), S. Murray (World Bank).
+
+### Cloudy With a Chance of Significance
+
+In review · [Working paper](http://arxiv.org/abs/2612.03305)
+
+The choice of rainfall measure and data product changes the strength of rainfall instruments and the results they produce, leaving room for selective inference. We review 4,191 papers and test fourteen rainfall metrics from six remote sensing products, using data on over 23,000 households in six African countries. Collaborators: J.D. Michler (UArizona), C. Agme, T. Kilic (World Bank).
 
 ### Leveraging in Situ Sensors to Improve Measurement of Weather, Climate Variability, and Links to Socioeconomic Outcomes
 
@@ -34,9 +40,25 @@ This work explores the opportunities and challenges of incorporating gridded wea
 
 This project studies how smallholder crop productivity changed between 2008 and 2021 in six Sub-Saharan African countries: Ethiopia, Malawi, Mali, Niger, Nigeria, and Tanzania. Using harmonized World Bank LSMS-ISA data, we measure productivity as real output value per hectare and estimate a common set of trend specifications at four levels of aggregation: the plot, household, plot manager, and geographic cluster. We find little evidence of broad-based productivity growth, but the conclusion depends on the level of aggregation. Plot-level specifications often suggest decline, while more aggregated specifications are generally flat. A within-between decomposition for a balanced household panel shows that the overall decline is driven primarily by a negative between-household component rather than within-household deterioration, and a parallel decomposition of labor shows a shift from family to hired labor without corresponding productivity gains. These findings suggest that widely used aggregation choices can materially change inference about agricultural productivity trends, and they help explain why evidence of broad-based gains remains limited. We have a working paper, available upon request. Collaborator: R. Guerra Su (TAMU).
 
-### wxsum and wxsumR: Tools for Weather Data Processing
+## Metascience: AI and Research Ethics
 
-Alongside this research, we've developed a pair of packages for processing temperature and precipitation data for economic analysis: *wxsum* for Stata (available via SSC: `ssc install wxsum`, and on [GitHub](https://github.com/jdavidm/wxsum)) and *wxsumR* for R (forthcoming). A companion methods paper (with J.D. Michler, O. Barriga Cabanillas, A. Michuda, J.C. Oliver), forthcoming in the [*Stata Journal*](https://www.stata-journal.com/), documents the approach behind these tools.
+How do new tools and research practices affect what we can trust, and what we owe the people in our data?
+
+### Mining Meaning: Generative AI and Literature Reviews
+
+This work evaluates whether large language models (LLMs) can support rigorous, high-stakes literature review tasks in economics. We focus on research that uses weather shocks, such as rainfall variation or temperature extremes, as instrumental variables to identify causal effects. Weather IVs are widely used but actively debated, making them a useful stress test for whether LLMs can synthesize complex and contested literatures. We assess LLMs' ability to compile and summarize requested information from a large body of work. Collaborators: J.D. Michler (UArizona), K. Douglas (UC Davis).
+
+### Public Use, Private Lives: Informed Consent for Public Use Survey Data
+
+This work revisits informed consent for household survey data that are released for public use. Respondents agree to take part in a specific survey, but their data may later be shared, linked, and reused by researchers they will never meet, for purposes no one anticipated at the time of collection. We examine what meaningful consent looks like under these conditions and what it implies for the institutions that collect and release survey data and for the researchers who use it. The project builds on earlier work on ethics in development research, including [“What Do You Mean by ‘Informed Consent’? Ethics in Economic Development Research”](https://onlinelibrary.wiley.com/doi/full/10.1002/aepp.13112) (with M. Smale) in *Applied Economic Perspectives and Policy*. Collaborators: A. Palacios-López (World Bank), T. Kilic (World Bank).
+
+### AI and the Future of Economic Research
+
+This work reviews how artificial intelligence is reshaping applied economics research and outlines directions for the agricultural and applied economics community. We treat AI as a tool, not a coauthor, and emphasize a central through line: meaningful human oversight is essential. We synthesize what AI can and cannot do well as research support alongside the key conceptual and ethical risks. We also discuss AI use in peer review, arguing that potential conveniences are outweighed by practical and ethical concerns. We then review evolving publisher, journal, and institutional guidelines for authors and reviewers, highlighting the importance of disclosure and clear standards, and offer recommendations for best practices that balance time savings with skill development, identify points of consensus and disagreement, and anticipate how norms and incentives may need to adapt as the technology continues to change. This work has been retitled “Riding the Wave or Drowning in the Sea? A Review of Generative Artificial Intelligence in Applied Economics Research and Directions for the Future” (with J. Ricker-Gilbert, Purdue) and is currently in review.
+
+### TRACE: A Lifecycle Framework for AI Disclosure in Science
+
+This paper proposes a lifecycle framework for disclosing AI use in scientific research, moving from general principles about AI's role in economics (above) toward a concrete, actionable disclosure standard. Currently in review.
 
 ## Households and Food Security
 
@@ -72,20 +94,6 @@ This project examines how households in Puerto Rico cope with extreme heat, exte
 
 Federal public lands make up nearly 40 percent of Arizona's land area, but assessments of the recreation they support usually report visitor spending, jobs, and output rather than the benefits visitors themselves receive. This project reports both, combining input-output modeling of economic contributions with benefit transfer estimates of recreation use value for lands managed by the U.S. Forest Service, National Park Service, and Bureau of Land Management. We find that the two measures rank recreation settings differently: spending-based reporting understates the importance of near-metropolitan, day-use sites, with implications for how managers prioritize recreation investment. Collaborator: J. Taylor.
 
-## Ethics, Generative AI, and Machine Learning
+## Tools and Code
 
-### Public Use, Private Lives: Informed Consent for Public Use Survey Data
-
-This work revisits informed consent for household survey data that are released for public use. Respondents agree to take part in a specific survey, but their data may later be shared, linked, and reused by researchers they will never meet, for purposes no one anticipated at the time of collection. We examine what meaningful consent looks like under these conditions and what it implies for the institutions that collect and release survey data and for the researchers who use it. The project builds on earlier work on ethics in development research, including [“What Do You Mean by ‘Informed Consent’? Ethics in Economic Development Research”](https://onlinelibrary.wiley.com/doi/full/10.1002/aepp.13112) (with M. Smale) in *Applied Economic Perspectives and Policy*. Collaborators: A. Palacios-López (World Bank), T. Kilic (World Bank).
-
-### Mining Meaning: Generative AI and Literature Reviews
-
-This work evaluates whether large language models (LLMs) can support rigorous, high-stakes literature review tasks in economics. We focus on research that uses weather shocks, such as rainfall variation or temperature extremes, as instrumental variables to identify causal effects. Weather IVs are widely used but actively debated, making them a useful stress test for whether LLMs can synthesize complex and contested literatures. We assess LLMs' ability to compile and summarize requested information from a large body of work. Collaborators: J.D. Michler (UArizona), K. Douglas (UC Davis).
-
-### AI and the Future of Economic Research
-
-This work reviews how artificial intelligence is reshaping applied economics research and outlines directions for the agricultural and applied economics community. We treat AI as a tool, not a coauthor, and emphasize a central through line: meaningful human oversight is essential. We synthesize what AI can and cannot do well as research support alongside the key conceptual and ethical risks. We also discuss AI use in peer review, arguing that potential conveniences are outweighed by practical and ethical concerns. We then review evolving publisher, journal, and institutional guidelines for authors and reviewers, highlighting the importance of disclosure and clear standards, and offer recommendations for best practices that balance time savings with skill development, identify points of consensus and disagreement, and anticipate how norms and incentives may need to adapt as the technology continues to change. This work has been retitled “Riding the Wave or Drowning in the Sea? A Review of Generative Artificial Intelligence in Applied Economics Research and Directions for the Future” (with J. Ricker-Gilbert, Purdue) and is currently in review.
-
-### TRACE: A Lifecycle Framework for AI Disclosure in Science
-
-This paper proposes a lifecycle framework for disclosing AI use in scientific research, moving from general principles about AI's role in economics (above) toward a concrete, actionable disclosure standard. Currently in review.
+*wxsum* (Stata) and *wxsumR* (R) process temperature and precipitation data for economic analysis. *wxsum* is available via SSC (`ssc install wxsum`) and on [GitHub](https://github.com/jdavidm/wxsum), and *wxsumR* is forthcoming. A companion methods paper, forthcoming in the [*Stata Journal*](https://www.stata-journal.com/), documents the approach behind both. Collaborators: J.D. Michler, O. Barriga Cabanillas, A. Michuda, J.C. Oliver.
