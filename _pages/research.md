@@ -62,6 +62,8 @@ This paper proposes a lifecycle framework for disclosing AI use in scientific re
 
 ## Households and Food Security
 
+How do households make decisions about work, markets, and food, and who benefits from those decisions?
+
 ### Agricultural Commercialization and Gender
 
 This work explores agricultural commercialization, which is frequently promoted as a pathway to rural development in Sub-Saharan Africa, and asks how gender shapes who takes part in agricultural markets and who benefits. Using Living Standards Measurement Study – Integrated Surveys on Agriculture data for Ethiopia, Nigeria, and Tanzania, we find that gender disparities in commercialization are context-specific, underscoring the need for country-tailored interventions that address institutional and market barriers faced by women farmers. This is the focus of [“Gender and Agricultural Commercialization in Sub-Saharan Africa: Evidence from Three Panel Surveys,”](https://arxiv.org/abs/2509.19556) which is available as a working paper on arXiv. A second paper, “Land, Not Markets? Decomposing Gender Gaps in Smallholder Commercialization in Sub-Saharan Africa,” asks whether gaps in endowments or in market access explain these differences. We find that within-crop selling explains most of the gap, and that land endowments, rather than market access, account for most of what can be explained. Both papers are currently in review. Collaborators: K. Kafle (TAMU), W. Li (TAMU).
@@ -81,6 +83,8 @@ Current food insecurity measures have been used in disaster contexts, but there 
 A publication from this project was published in the *Journal of the Academy of Nutrition and Dietetics*: [“A Mixed-Methods Approach to the Development of a Disaster Food Security Framework.”](https://www.sciencedirect.com/science/article/pii/S2212267223002368) A related paper, currently in review with N. Koyratty, C. Byker-Shanks, M. Niles, S. Bliss, and L. Clay, presents the development and psychometric validation of a Disaster Food Security Scale, a concrete step toward the new metric described above.
 
 ## Climate, Crises, and Resilience
+
+How do people experience, value, and respond to environmental risks?
 
 ### Valuation of Climate and Human Behavior
 
